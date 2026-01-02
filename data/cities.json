@@ -1,0 +1,52 @@
+{
+  "cities": [
+    {
+      "id": "2",
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.71337890625
+      }
+    },
+    {
+      "id": "3",
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      }
+    },
+    {
+      "id": "8baf",
+      "cityName": "Bussiere-Dunoise",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-12-31T08:00:00.000Z",
+      "notes": " k jjkjk",
+      "position": {
+        "lat": 46.25356034716615,
+        "lng": 1.7086360797732516
+      }
+    },
+    {
+      "id": "214a",
+      "cityName": "Solway Firth",
+      "country": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "emoji": "🇬🇧",
+      "date": "2026-01-02T08:00:00.000Z",
+      "notes": "good",
+      "position": {
+        "lat": 54.570571416478884,
+        "lng": -4.046852566484378
+      }
+    }
+  ]
+}
